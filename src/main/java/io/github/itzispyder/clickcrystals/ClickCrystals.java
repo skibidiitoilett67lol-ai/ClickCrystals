@@ -24,6 +24,7 @@
 package io.github.itzispyder.clickcrystals;
 
 import com.google.gson.Gson;
+import io.github.itzispyder.clickcrystals.modules.modules.misc.TriggerBotModule;
 import io.github.itzispyder.clickcrystals.client.commands.commands.*;
 import io.github.itzispyder.clickcrystals.client.commands.commands.pixelart.PixelArtCommand;
 import io.github.itzispyder.clickcrystals.client.system.*;
@@ -369,6 +370,7 @@ public final class ClickCrystals implements ModInitializer, Global {
         system.addModule(new ItemHighlight());
         system.addModule(new TotemChams());
         system.addModule(new ElytraShadow());
+        system.addModule(new TriggerBotModule());
     }
 
     @SuppressWarnings("all")
